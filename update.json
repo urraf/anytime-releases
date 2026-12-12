@@ -1,18 +1,18 @@
 {
-  "version": "2.1.0",
-  "build": 4,
-  "minBuild": 4,
-  "notes": "\u2022 A series now plays from the server that worked for its last episode, so episodes start much faster\n\u2022 The next episode is found while you watch the current one\n\u2022 Servers that had nothing for a title are skipped\n\u2022 New opening animation\n\u2022 Updates now install from inside the app",
+  "version": "2.2.0",
+  "build": 5,
+  "minBuild": 5,
+  "notes": "Videos start much faster: a title's video loads while you look at its page, and the next episode loads before the current one ends. Hindi plays from the first second. Dead server links are skipped at once instead of failing after a long wait, and a video stuck loading moves to a faster server by itself. Changing the server switches straight away. When the player is locked, Back works and the screen turns with your phone. The timeline follows your finger when you slide.",
   "apks": {
-    "arm64-v8a": "https://github.com/urraf/anytime-releases/releases/download/v2.1.0/AnyTime-2.1.0.apk",
-    "armeabi-v7a": "https://github.com/urraf/anytime-releases/releases/download/v2.1.0/AnyTime-2.1.0-older-32bit-phones.apk"
+    "arm64-v8a": "https://github.com/urraf/anytime-releases/releases/download/v2.2.0/AnyTime-2.2.0.apk",
+    "armeabi-v7a": "https://github.com/urraf/anytime-releases/releases/download/v2.2.0/AnyTime-2.2.0-older-32bit-phones.apk"
   },
   "sizes": {
-    "arm64-v8a": 21179892,
-    "armeabi-v7a": 18805592
+    "arm64-v8a": 21310960,
+    "armeabi-v7a": 18838360
   },
   "sha256": {
-    "arm64-v8a": "0b6bf968750a028cf32b19ec94e7e744983cf75befdb65559e20fe74048eab09",
-    "armeabi-v7a": "c6532a06e967e36e0b52ffba4b5e929ed089f3ccc43ea0f51eab4b7cbb57dc56"
+    "arm64-v8a": "9e1f3d514268d94957b00a794321084079c1ec500b2268161fbddc8e1b739dfd",
+    "armeabi-v7a": "ab30ad382127c18cfc7f37083db2d8bdba87402e192061012f123b2362c8fcf2"
   }
 }
