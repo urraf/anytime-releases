@@ -1,0 +1,18 @@
+{
+  "version": "2.1.0",
+  "build": 4,
+  "minBuild": 4,
+  "notes": "\u2022 A series now plays from the server that worked for its last episode, so episodes start much faster\n\u2022 The next episode is found while you watch the current one\n\u2022 Servers that had nothing for a title are skipped\n\u2022 New opening animation\n\u2022 Updates now install from inside the app",
+  "apks": {
+    "arm64-v8a": "https://github.com/urraf/anytime-releases/releases/download/v2.1.0/AnyTime-2.1.0.apk",
+    "armeabi-v7a": "https://github.com/urraf/anytime-releases/releases/download/v2.1.0/AnyTime-2.1.0-older-32bit-phones.apk"
+  },
+  "sizes": {
+    "arm64-v8a": 21179892,
+    "armeabi-v7a": 18805592
+  },
+  "sha256": {
+    "arm64-v8a": "0b6bf968750a028cf32b19ec94e7e744983cf75befdb65559e20fe74048eab09",
+    "armeabi-v7a": "c6532a06e967e36e0b52ffba4b5e929ed089f3ccc43ea0f51eab4b7cbb57dc56"
+  }
+}
