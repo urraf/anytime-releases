@@ -1,18 +1,18 @@
 {
-  "version": "2.3.0",
-  "build": 6,
-  "minBuild": 6,
-  "notes": "New AnyTime logo and a new animated opening. Fixed: Back on a title page closing the app on newer Android.",
+  "version": "2.4.0",
+  "build": 7,
+  "minBuild": 7,
+  "notes": "Player lock holds the screen and Back until you unlock. Green Doomsday look and opening. Better recommendations.",
   "apks": {
-    "arm64-v8a": "https://github.com/urraf/anytime-releases/releases/download/v2.3.0/AnyTime-2.3.0.apk",
-    "armeabi-v7a": "https://github.com/urraf/anytime-releases/releases/download/v2.3.0/AnyTime-2.3.0-older-32bit-phones.apk"
+    "arm64-v8a": "https://github.com/urraf/anytime-releases/releases/download/v2.4.0/AnyTime-2.4.0.apk",
+    "armeabi-v7a": "https://github.com/urraf/anytime-releases/releases/download/v2.4.0/AnyTime-2.4.0-older-32bit-phones.apk"
   },
   "sizes": {
-    "arm64-v8a": 21395908,
-    "armeabi-v7a": 19021612
+    "arm64-v8a": 21473340,
+    "armeabi-v7a": 19115424
   },
   "sha256": {
-    "arm64-v8a": "e5f4ce515bb23cab7a4f95475a294e6e2072da7c011f78e42b19764502370852",
-    "armeabi-v7a": "5ece83d6a669ea2c842cd38a7802f822fa759f09986247d1d96adce0b94d55b6"
+    "arm64-v8a": "5a3307d0f801e5270b6ed98778b5251c97a429ae3d4d73dd695855af20478144",
+    "armeabi-v7a": "e1b5febb9a43ee7265d94bf798437e945d84f119cca3ff1f63be3fecb676e960"
   }
 }
